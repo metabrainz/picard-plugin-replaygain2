@@ -36,7 +36,7 @@ class PluginConfig:
         api.plugin_config.register_option(
             PLUGIN_CONFIG_ALBUM_AES77,
             False,
-            title=api.tr("qt.ReplayGain2OptionsPage.album_aes77.help"),
+            title=api.tr("qt.ReplayGain2OptionsPage.album_aes77.label"),
             in_profile=True,
         )
         api.plugin_config.register_option(
